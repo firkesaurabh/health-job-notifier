@@ -1,15 +1,9 @@
 {
-  "total_runs": 1714,
+  "total_runs": 1715,
   "total_matches": 523,
-  "last_run": "2026-11-28 21:55",
+  "last_run": "2026-11-29 02:43",
   "jobs_collected": 20,
-  "new_jobs": 12,
-  "matches": 1,
-  "last_matches": [
-    {
-      "title": "Sr Business Analyst \u2013 ServiceNow",
-      "company": "iBeris Software Solutions",
-      "url": "https://in.linkedin.com/jobs/view/sr-business-analyst-%E2%80%93-servicenow-at-iberis-software-solutions-4495359838"
-    }
-  ]
+  "new_jobs": 6,
+  "matches": 0,
+  "last_matches": []
 }
