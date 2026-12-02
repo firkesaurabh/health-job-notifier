@@ -1,9 +1,35 @@
 {
-  "total_runs": 1721,
-  "total_matches": 524,
-  "last_run": "2026-12-01 12:35",
-  "jobs_collected": 0,
-  "new_jobs": 0,
-  "matches": 0,
-  "last_matches": []
+  "total_runs": 1722,
+  "total_matches": 530,
+  "last_run": "2026-12-02 11:24",
+  "jobs_collected": 43,
+  "new_jobs": 36,
+  "matches": 6,
+  "last_matches": [
+    {
+      "title": "Business Analyst (US Healthcare Domain)",
+      "company": "Programmers.io",
+      "url": "https://in.linkedin.com/jobs/view/business-analyst-us-healthcare-domain-at-programmers-io-4496623000"
+    },
+    {
+      "title": "Business Analyst (US Healthcare Domain)",
+      "company": "Programmers.io",
+      "url": "https://in.linkedin.com/jobs/view/business-analyst-us-healthcare-domain-at-programmers-io-4496605793"
+    },
+    {
+      "title": "Jr. Business Analyst ( Freshers / Exp )",
+      "company": "GetixHealth",
+      "url": "https://in.linkedin.com/jobs/view/jr-business-analyst-freshers-exp-at-getixhealth-4496632660"
+    },
+    {
+      "title": "Lead Business Analyst - Guidewire",
+      "company": "EPAM Systems",
+      "url": "https://in.linkedin.com/jobs/view/lead-business-analyst-guidewire-at-epam-systems-4496634449"
+    },
+    {
+      "title": "Lead Business Analyst - Guidewire",
+      "company": "EPAM Systems",
+      "url": "https://in.linkedin.com/jobs/view/lead-business-analyst-guidewire-at-epam-systems-4496633462"
+    }
+  ]
 }
