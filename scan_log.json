@@ -1,25 +1,15 @@
 {
-  "total_runs": 1724,
-  "total_matches": 533,
-  "last_run": "2026-12-04 08:27",
-  "jobs_collected": 34,
-  "new_jobs": 28,
-  "matches": 3,
+  "total_runs": 1725,
+  "total_matches": 534,
+  "last_run": "2026-12-04 17:30",
+  "jobs_collected": 33,
+  "new_jobs": 21,
+  "matches": 1,
   "last_matches": [
     {
-      "title": "Allianz - Lead Business Analyst - Insurance Domain",
-      "company": "Allianz Technology",
-      "url": "https://in.linkedin.com/jobs/view/allianz-lead-business-analyst-insurance-domain-at-allianz-technology-4497375013"
-    },
-    {
-      "title": "Senior Business Analyst - Operations - Onsite Bangalore",
-      "company": "TSI - Transworld Systems Inc.",
-      "url": "https://in.linkedin.com/jobs/view/senior-business-analyst-operations-onsite-bangalore-at-tsi-transworld-systems-inc-4495746795"
-    },
-    {
-      "title": "Senior Business Systems Analyst",
-      "company": "PFI Innovation Centre India",
-      "url": "https://in.linkedin.com/jobs/view/senior-business-systems-analyst-at-pfi-innovation-centre-india-4498243803"
+      "title": "Business Analyst",
+      "company": "Evolent",
+      "url": "https://in.linkedin.com/jobs/view/business-analyst-at-evolent-4496105301"
     }
   ]
 }
