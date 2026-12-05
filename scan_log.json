@@ -1,15 +1,15 @@
 {
-  "total_runs": 1725,
-  "total_matches": 534,
-  "last_run": "2026-12-04 17:30",
-  "jobs_collected": 33,
-  "new_jobs": 21,
+  "total_runs": 1726,
+  "total_matches": 535,
+  "last_run": "2026-12-05 00:17",
+  "jobs_collected": 17,
+  "new_jobs": 3,
   "matches": 1,
   "last_matches": [
     {
-      "title": "Business Analyst",
-      "company": "Evolent",
-      "url": "https://in.linkedin.com/jobs/view/business-analyst-at-evolent-4496105301"
+      "title": "Senior Business Analyst",
+      "company": "Persistent Systems",
+      "url": "https://in.linkedin.com/jobs/view/senior-business-analyst-at-persistent-systems-4497514293"
     }
   ]
 }
