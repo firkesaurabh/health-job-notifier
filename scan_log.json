@@ -1,9 +1,15 @@
 {
-  "total_runs": 1739,
-  "total_matches": 539,
-  "last_run": "2026-12-10 04:45",
-  "jobs_collected": 20,
-  "new_jobs": 9,
-  "matches": 0,
-  "last_matches": []
+  "total_runs": 1740,
+  "total_matches": 540,
+  "last_run": "2026-12-10 20:23",
+  "jobs_collected": 24,
+  "new_jobs": 16,
+  "matches": 1,
+  "last_matches": [
+    {
+      "title": "Insurance Claims Business Analyst",
+      "company": "The Hartford India",
+      "url": "https://in.linkedin.com/jobs/view/insurance-claims-business-analyst-at-the-hartford-india-4498770300"
+    }
+  ]
 }
