@@ -1,9 +1,15 @@
 {
-  "total_runs": 1745,
-  "total_matches": 542,
-  "last_run": "2026-12-14 00:15",
-  "jobs_collected": 20,
-  "new_jobs": 12,
-  "matches": 0,
-  "last_matches": []
+  "total_runs": 1746,
+  "total_matches": 543,
+  "last_run": "2026-12-14 14:59",
+  "jobs_collected": 25,
+  "new_jobs": 22,
+  "matches": 1,
+  "last_matches": [
+    {
+      "title": "Sr Business Analyst - Life Insurance",
+      "company": "Verisk",
+      "url": "https://in.linkedin.com/jobs/view/sr-business-analyst-life-insurance-at-verisk-4501951771"
+    }
+  ]
 }
