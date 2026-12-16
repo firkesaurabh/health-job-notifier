@@ -1,20 +1,9 @@
 {
-  "total_runs": 1747,
+  "total_runs": 1748,
   "total_matches": 545,
-  "last_run": "2026-12-15 11:49",
-  "jobs_collected": 34,
-  "new_jobs": 27,
-  "matches": 2,
-  "last_matches": [
-    {
-      "title": "Senior Business Analyst \u2013 General Insurance",
-      "company": "Knowledge Artisans Private Limited",
-      "url": "https://in.linkedin.com/jobs/view/senior-business-analyst-%E2%80%93-general-insurance-at-knowledge-artisans-private-limited-4500720116"
-    },
-    {
-      "title": "Senior Business Analyst",
-      "company": "Persistent Systems",
-      "url": "https://in.linkedin.com/jobs/view/senior-business-analyst-at-persistent-systems-4500385823"
-    }
-  ]
+  "last_run": "2026-12-16 05:18",
+  "jobs_collected": 10,
+  "new_jobs": 7,
+  "matches": 0,
+  "last_matches": []
 }
