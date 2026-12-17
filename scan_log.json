@@ -1,20 +1,15 @@
 {
-  "total_runs": 1751,
-  "total_matches": 548,
-  "last_run": "2026-12-17 03:41",
-  "jobs_collected": 33,
-  "new_jobs": 20,
-  "matches": 2,
+  "total_runs": 1752,
+  "total_matches": 549,
+  "last_run": "2026-12-17 10:39",
+  "jobs_collected": 20,
+  "new_jobs": 9,
+  "matches": 1,
   "last_matches": [
     {
-      "title": "Business Analyst- ePOS",
-      "company": "360F",
-      "url": "https://in.linkedin.com/jobs/view/business-analyst-epos-at-360f-4502318571"
-    },
-    {
-      "title": "Senior Business Analyst -  P&C",
-      "company": "Chubb",
-      "url": "https://in.linkedin.com/jobs/view/senior-business-analyst-p-c-at-chubb-4503050881"
+      "title": "Senior Business Analyst",
+      "company": "Anoud Technologies LLC",
+      "url": "https://in.linkedin.com/jobs/view/senior-business-analyst-at-anoud-technologies-llc-4501666470"
     }
   ]
 }
