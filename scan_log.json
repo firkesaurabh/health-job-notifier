@@ -1,15 +1,9 @@
 {
-  "total_runs": 1752,
+  "total_runs": 1753,
   "total_matches": 549,
-  "last_run": "2026-12-17 10:39",
-  "jobs_collected": 20,
-  "new_jobs": 9,
-  "matches": 1,
-  "last_matches": [
-    {
-      "title": "Senior Business Analyst",
-      "company": "Anoud Technologies LLC",
-      "url": "https://in.linkedin.com/jobs/view/senior-business-analyst-at-anoud-technologies-llc-4501666470"
-    }
-  ]
+  "last_run": "2026-12-17 16:59",
+  "jobs_collected": 39,
+  "new_jobs": 23,
+  "matches": 0,
+  "last_matches": []
 }
