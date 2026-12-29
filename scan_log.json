@@ -1,15 +1,9 @@
 {
-  "total_runs": 1802,
+  "total_runs": 1803,
   "total_matches": 560,
-  "last_run": "2026-12-28 19:35",
-  "jobs_collected": 31,
-  "new_jobs": 16,
-  "matches": 1,
-  "last_matches": [
-    {
-      "title": "Business Analyst",
-      "company": "Digit Insurance",
-      "url": "https://in.linkedin.com/jobs/view/business-analyst-at-digit-insurance-4505004015"
-    }
-  ]
+  "last_run": "2026-12-29 02:39",
+  "jobs_collected": 10,
+  "new_jobs": 0,
+  "matches": 0,
+  "last_matches": []
 }
